@@ -1,0 +1,65 @@
+# ─── Planning ──────────────────────────────────────────
+Plano/*
+
+# ─── Visual Studio ────────────────────────────────────
+.vs/
+
+# ─── Continue (AI coding assistant) ──────────────────
+.continue/
+
+# ─── Build artifacts ─────────────────────────────────
+bin/
+obj/
+
+# ─── .NET / C# ───────────────────────────────────────
+*.user
+*.suo
+*.sln.docstates
+*.userprefs
+*.csproj.user
+*.pyc
+*.pyo
+*_i.c
+*_p.c
+*.ilk
+*.meta
+*.obj
+*.pch
+*.pdb
+*.pgc
+*.pgd
+*.rsp
+*.sbr
+*.tlb
+*.tli
+*.tlh
+*.tmp
+*.tmp_proj
+*_wpftmp.csproj
+*.log
+*.tlog
+*.vspscc
+*.vssscc
+.builds
+.dotnet/
+~$*
+
+# ─── NuGet ───────────────────────────────────────────
+*.nupkg
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+*.nuget.props
+*.nuget.targets
+
+# ─── IDE / Editor ────────────────────────────────────
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.sublime-workspace
+
+# ─── OS files ────────────────────────────────────────
+Thumbs.db
+.DS_Store
+Desktop.ini
